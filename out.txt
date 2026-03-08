@@ -1,0 +1,13 @@
+Starting project at C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp
+Error: ENOENT: no such file or directory, mkdir 'C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\.expo\metro\externals\node:sea'
+Error: ENOENT: no such file or directory, mkdir 'C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\.expo\metro\externals\node:sea'
+    at Object.mkdir (node:internal/fs/promises:856:10)
+    at tapNodeShims (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\metro\externals.ts:97:7)
+    at Object.setupNodeExternals (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\metro\externals.ts:50:3)
+    at Object.withMetroMultiPlatformAsync (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\metro\withMetroMultiPlatform.ts:480:3)
+    at loadMetroConfigAsync (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\metro\instantiateMetro.ts:108:12)
+    at Object.instantiateMetroAsync (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\metro\instantiateMetro.ts:147:53)
+    at MetroBundlerDevServer.startImplementationAsync (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\metro\MetroBundlerDevServer.ts:414:58)
+    at MetroBundlerDevServer.startAsync (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\BundlerDevServer.ts:159:18)
+    at DevServerManager.startAsync (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\server\DevServerManager.ts:176:7)
+    at startAsync (C:\Users\lucky\Downloads\OneDrive\Desktop\NewsApp\NewsApp\node_modules\@expo\cli\src\start\startAsync.ts:93:3)
